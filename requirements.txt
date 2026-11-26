@@ -1,0 +1,7 @@
+pandas
+pyarrow
+xgboost
+scikit-learn
+mlflow
+neo4j
+numpy

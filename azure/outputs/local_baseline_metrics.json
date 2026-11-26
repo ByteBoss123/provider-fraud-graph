@@ -1,0 +1,6 @@
+{
+  "prepare": {"pdf_url": "https://www.cms.gov/files/document/r225soma.pdf", "deficiency_url": "https://data.cms.gov/provider-data/sites/default/files/resources/327fc64eff7ccc64fd7d23c853bb1ade_1792181729/NH_HealthCitations_Oct2026.csv", "chunks": 678, "ftags_in_corpus": 55, "citation_rows": 418682, "queries": 54, "queries_citation_weight": 147815},
+  "bm25": {"recall_at_5": 0.9629629629629629, "mrr_at_10": 0.9127278071722515, "recall_at_5_citation_weighted": 0.9886006156344078, "queries": 54},
+  "vector_minilm": {"recall_at_5": 0.9259259259259259, "mrr_at_10": 0.8458553791887125, "recall_at_5_citation_weighted": 0.9904948753509455, "queries": 54},
+  "hybrid_rrf": {"recall_at_5": 0.9259259259259259, "mrr_at_10": 0.8462962962962963, "recall_at_5_citation_weighted": 0.87608835368535, "queries": 54}
+}

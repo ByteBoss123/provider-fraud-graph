@@ -1,0 +1,11 @@
+{
+  "trigger": "S3 ObjectCreated on events/incoming/*.jsonl -> Lambda ltc-risk-scorer (python3.12, 256 MB)",
+  "records_scored": 4406,
+  "dynamodb_items_written": 4406,
+  "batch_ms": 7832.2,
+  "lambda_duration_ms": 8130.42,
+  "init_duration_ms": 629.96,
+  "max_memory_mb": 115,
+  "roc_auc_of_lambda_scores_vs_labels": 0.7007243877559552,
+  "roc_auc_offline_same_model": 0.7007247012984841
+}

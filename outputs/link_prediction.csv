@@ -1,0 +1,3 @@
+method,roc_auc,average_precision
+FastRP embeddings + logistic regression,0.9799105236499999,0.9836800934303146
+Preferential attachment baseline,0.9170304082000001,0.9136122727165029

@@ -1,0 +1,10 @@
+{
+  "questions": 54,
+  "gold_in_retrieved_top4": 0.9074,
+  "answer_cites_correct_ftag": 0.9074,
+  "all_citations_grounded_in_retrieved": 0.9815,
+  "answers_with_no_citation": 1,
+  "model": "gpt-4.1-mini (Azure OpenAI deployment on devsafety-aoai-a69ae9e1)",
+  "retrieval": "Azure AI Search hybrid, top 4",
+  "run": "Azure Cloud Shell, 2026-11-26"
+}

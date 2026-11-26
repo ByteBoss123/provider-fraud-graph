@@ -1,0 +1,77 @@
+ptype,test_providers,excluded,mean_risk
+Pain Management,195,2,0.29788962
+Internal Medicine,10411,39,0.26285267
+Podiatry,1732,13,0.25408205
+Physical Medicine and Rehabilitation,744,6,0.24327211
+Family Practice,7322,41,0.23444404
+Interventional Pain Management,182,6,0.23120576
+Clinical Laboratory,244,1,0.20865092
+General Practice,679,4,0.19581921
+Otolaryngology,920,1,0.16318183
+Emergency Medicine,4144,9,0.15849923
+Psychiatry,2259,12,0.15681079
+Osteopathic Manipulative Medicine,60,0,0.15211634
+Neurology,1491,2,0.14647916
+Cardiology,2256,6,0.14066862
+Rheumatology,427,1,0.13731289
+Radiation Oncology,452,0,0.12841383
+Vascular Surgery,302,2,0.124524325
+Geriatric Medicine,191,3,0.12164328
+Endocrinology,562,0,0.11530927
+Orthopedic Surgery,1991,6,0.11440999
+Thoracic Surgery,223,0,0.11028521
+Ophthalmology,1936,3,0.10653492
+Urology,903,0,0.10009212
+Independent Diagnostic Testing Facility,327,0,0.09840575
+Infectious Disease,564,2,0.095212504
+Gastroenterology,1369,1,0.09473357
+Anesthesiology,4171,6,0.07947855
+Diagnostic Radiology,3084,3,0.0727999
+General Surgery,1888,1,0.069532625
+Pediatric Medicine,189,0,0.069213435
+Allergy/Immunology,362,0,0.06772792
+Physician Assistant,5272,6,0.06410201
+CRNA,3146,2,0.061000388
+Obstetrics/Gynecology,2560,12,0.0592166
+Physical Therapist,3815,5,0.057825714
+Nurse Practitioner,5959,8,0.055506185
+Neurosurgery,470,3,0.053686485
+Chiropractic,2970,5,0.04683256
+Clinical Psychologist,1553,2,0.04586847
+Pathology,1209,1,0.040968377
+Licensed Clinical Social Worker,1522,2,0.038922325
+Occupational therapist,378,1,0.038823623
+Sports Medicine,70,0,0.035340477
+Psychologist (billing independently),62,0,0.0349777
+Audiologist (billing independently),502,0,0.031837
+Nuclear Medicine,76,0,0.030963873
+Pulmonary Disease,921,0,0.03025913
+Plastic and Reconstructive Surgery,509,1,0.027774127
+Maxillofacial Surgery,68,0,0.023369912
+Hand Surgery,122,0,0.018081304
+Interventional Cardiology,171,0,0.016553104
+Speech Language Pathologist,69,0,0.0125315925
+Hematology,83,0,0.012211198
+Dermatology,1252,1,0.010733431
+Multispecialty Clinic/Group Practice,57,0,0.010708218
+Nephrology,896,2,0.009675411
+Colorectal Surgery (formerly proctology),142,0,0.009612964
+Ambulance Service Supplier,555,1,0.007348086
+Medical Oncology,330,1,0.00732174
+Surgical Oncology,103,0,0.006720014
+Interventional Radiology,150,0,0.0060724327
+Hospice and Palliative Care,60,0,0.006069585
+Cardiac Electrophysiology,146,0,0.0058921985
+Hematology/Oncology,813,2,0.005285597
+Critical Care (Intensivists),301,0,0.0052691116
+Gynecological/Oncology,96,0,0.0042299717
+Certified Clinical Nurse Specialist,73,0,0.003684802
+Cardiac Surgery,142,0,0.003096411
+Ambulatory Surgical Center,482,0,0.0027695505
+Oral Surgery (dentists only),123,0,0.0023102954
+Optometry,2322,3,0.0015858405
+Anesthesiologist Assistants,108,0,0.0008484056
+Registered Dietician/Nutrition Professional,161,0,0.0006128468
+Certified Nurse Midwife,50,0,0.0004498111
+Mass Immunization Roster Biller,2274,0,1.2060926e-05
+Centralized Flu,1467,0,1.1708219e-05

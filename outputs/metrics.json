@@ -1,0 +1,85 @@
+{
+  "isolation_forest_billing": {
+    "pr_auc": 0.004198370586144082,
+    "roc_auc": 0.6229901690082816,
+    "precision_at_100": 0.01,
+    "recall_top1pct": 0.021739130434782608,
+    "lift_top1pct": 2.174300428402151,
+    "base_rate": 0.002410471928482346,
+    "n_test": 95417,
+    "n_pos_test": 230
+  },
+  "xgb_billing": {
+    "pr_auc": 0.03439678267399826,
+    "roc_auc": 0.7665441618123776,
+    "precision_at_100": 0.12,
+    "recall_top1pct": 0.1391304347826087,
+    "lift_top1pct": 13.915522741773767,
+    "base_rate": 0.002410471928482346,
+    "n_test": 95417,
+    "n_pos_test": 230,
+    "best_iteration": 38,
+    "n_features": 41
+  },
+  "xgb_billing_structural": {
+    "pr_auc": 0.04230141865426533,
+    "roc_auc": 0.7688530266052955,
+    "precision_at_100": 0.12,
+    "recall_top1pct": 0.12608695652173912,
+    "lift_top1pct": 12.610942484732476,
+    "base_rate": 0.002410471928482346,
+    "n_test": 95417,
+    "n_pos_test": 230,
+    "best_iteration": 101,
+    "n_features": 110
+  },
+  "xgb_full_graph": {
+    "pr_auc": 0.029435876192048554,
+    "roc_auc": 0.6914596028595429,
+    "precision_at_100": 0.13,
+    "recall_top1pct": 0.11304347826086956,
+    "lift_top1pct": 11.306362227691185,
+    "base_rate": 0.002410471928482346,
+    "n_test": 95417,
+    "n_pos_test": 230,
+    "best_iteration": 1997,
+    "n_features": 114
+  },
+  "xgb_full_graph_on_fraud_type_label": {
+    "pr_auc": 0.036630823148592825,
+    "roc_auc": 0.7428458887323494,
+    "precision_at_100": 0.08,
+    "recall_top1pct": 0.14678899082568808,
+    "lift_top1pct": 14.681514819302599,
+    "base_rate": 0.0011423540878459813,
+    "n_test": 95417,
+    "n_pos_test": 109
+  },
+  "bootstrap_prauc_diff_full_vs_billing": {
+    "mean": -0.004841045233358335,
+    "ci95": [
+      -0.024948596353953377,
+      0.014567897761305388
+    ]
+  },
+  "bootstrap_prauc_diff_structural_vs_billing": {
+    "mean": 0.007609311185067561,
+    "ci95": [
+      -0.005262468287195553,
+      0.022049522580196296
+    ]
+  },
+  "link_prediction": {
+    "fastrp_hadamard_lr": {
+      "roc_auc": 0.9799105236499999,
+      "ap": 0.9836800934303146
+    },
+    "preferential_attachment": {
+      "roc_auc": 0.9170304082000001,
+      "ap": 0.9136122727165029
+    },
+    "n_test_pos": 200000,
+    "n_test_neg": 200000,
+    "note": "held-out edges never seen by GDS; negatives are random non-adjacent pairs"
+  }
+}

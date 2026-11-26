@@ -1,0 +1,9 @@
+{
+  "service": "devsafety-search-a69ae9e1 (Azure AI Search, Free tier, Sweden Central)",
+  "index": "ltc-appendix-pp",
+  "run": "Azure Cloud Shell, 2026-11-26",
+  "azure_ai_search_keyword": {"recall_at_5": 0.9629629629629629, "mrr_at_10": 0.9367283950617283, "recall_at_5_citation_weighted": 0.9886006156344078, "queries": 54},
+  "azure_ai_search_vector": {"recall_at_5": 0.9074074074074074, "mrr_at_10": 0.8514109347442681, "recall_at_5_citation_weighted": 0.9868619558231573, "queries": 54},
+  "azure_ai_search_hybrid": {"recall_at_5": 0.9444444444444444, "mrr_at_10": 0.8848765432098765, "recall_at_5_citation_weighted": 0.9973412711835741, "queries": 54},
+  "index_docs": 678
+}

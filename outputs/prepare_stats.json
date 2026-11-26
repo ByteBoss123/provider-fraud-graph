@@ -1,0 +1,59 @@
+{
+  "states": [
+    "CA",
+    "NY",
+    "FL",
+    "TX",
+    "MI"
+  ],
+  "providers": 318056,
+  "positives": 766,
+  "positives_fraud_type": 383,
+  "positive_rate": 0.002408380914052871,
+  "edges": 8092607,
+  "edges_test": 808436,
+  "national_edges_2015": 34856901,
+  "exclusion_types": {
+    "1128a1": 286,
+    "1128b4": 244,
+    "1128a4": 101,
+    "1128a3": 67,
+    "1128a2": 24,
+    "1128b7": 21,
+    "1128b1": 8,
+    "1128b5": 5,
+    "1128b14": 3,
+    "BRCH SA": 3,
+    "1128b2": 1,
+    "1128Aa": 1,
+    "1128b6": 1,
+    "1128b3": 1
+  },
+  "state_table": [
+    {
+      "state": "CA",
+      "sum": 191,
+      "count": 82260
+    },
+    {
+      "state": "NY",
+      "sum": 156,
+      "count": 71996
+    },
+    {
+      "state": "FL",
+      "sum": 155,
+      "count": 62061
+    },
+    {
+      "state": "TX",
+      "sum": 142,
+      "count": 64144
+    },
+    {
+      "state": "MI",
+      "sum": 122,
+      "count": 37595
+    }
+  ]
+}

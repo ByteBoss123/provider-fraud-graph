@@ -1,0 +1,18 @@
+{
+  "projection": {
+    "nodeCount": 318056,
+    "relationshipCount": 9528150
+  },
+  "louvain": {
+    "communityCount": 83139,
+    "modularity": 0.8701707889396219
+  },
+  "clustering": {
+    "averageClusteringCoefficient": 0.47009111061722025
+  },
+  "homophily": {
+    "edges": 8092607,
+    "pos_pos": 180,
+    "pos_neg": 40205
+  }
+}

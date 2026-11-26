@@ -1,0 +1,9 @@
+{
+  "workspace": "Databricks Free Edition (serverless)",
+  "delta_table": "workspace.default.ltc_facility_features",
+  "rows": 14686,
+  "mlflow_experiment": "/Users/<you>/ltc-penalty-risk",
+  "facility_only": {"test_roc_auc": 0.728, "test_pr_auc": 0.685, "n_features": 36},
+  "facility_plus_ownership_graph": {"test_roc_auc": 0.726, "test_pr_auc": 0.685, "n_features": 41},
+  "note": "XGBoost 2.1.4, 400 trees, same train/test split as the AWS run; values as displayed (3 decimals) in the MLflow run table"
+}

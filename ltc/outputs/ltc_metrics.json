@@ -1,0 +1,17 @@
+{
+  "facilities": 14686,
+  "fined": 6468,
+  "base_rate": 0.440419447092469,
+  "owners": 62678,
+  "ownership_edges": 164388,
+  "graph": {
+    "projection": {"nodeCount": 77364, "relationshipCount": 328776},
+    "wcc": {"componentCount": 1700},
+    "louvain": {"communityCount": 1876, "modularity": 0.954267469660882},
+    "co_owned_query_rows": 14686
+  },
+  "xgb_facility_only": {"roc_auc": 0.7345413081830419, "pr_auc": 0.6878358772010016, "best_iteration": 190, "n_features": 36},
+  "xgb_facility_plus_ownership_graph": {"roc_auc": 0.7305793847877526, "pr_auc": 0.6866899880497181, "best_iteration": 362, "n_features": 41},
+  "bootstrap_rocauc_gain_graph": {"mean": -0.00400415694971446, "ci95": [-0.008589593794894332, 0.0001388861124431677]},
+  "logreg_for_lambda": {"roc_auc": 0.7007247012984841, "pr_auc": 0.6324309306322506}
+}
