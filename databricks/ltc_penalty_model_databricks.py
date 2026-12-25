@@ -75,5 +75,5 @@ print(pd.DataFrame(results).T)
 # COMMAND ----------
 
 # MAGIC %md
-# MAGIC Paste the printed table back to Claude. Those numbers (and the Delta table / MLflow
-# MAGIC experiment in your workspace) are what the resume line will cite.
+# MAGIC The printed table, the Delta table and the MLflow experiment hold the results of this run
+# MAGIC (saved copy: `databricks/databricks_run.json`).
