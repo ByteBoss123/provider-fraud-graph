@@ -40,6 +40,22 @@ Leakage controls:
 - Nodes are split 70/30 (stratified) before any label-derived feature is built. Neighbor exclusion share, community exclusion rate (leave-one-out) and vector-index kNN hits use training labels only.
 - XGBoost early stopping uses a validation split carved out of the training nodes; test nodes are scored once.
 
+## Tests
+
+```bash
+pip install -r requirements.txt pytest
+python -m pytest -q
+```
+
+The tests run on small fixtures with no Neo4j, AWS or data download, and in GitHub Actions on every push to `main`. They check that:
+- flipping held-out labels, or adding held-out edges, leaves every label-derived feature unchanged;
+- a provider's own label never enters its community exclusion rate;
+- only exclusions dated 2016 or later become labels;
+- the Lambda scorer standardizes inputs and writes both outputs;
+- the results table below matches `outputs/metrics.json`.
+
+They do not re-run the full graph build or the Neo4j queries.
+
 ## Results (test set: 95,417 providers, 230 later excluded)
 
 | Model | PR-AUC | ROC-AUC | Precision in top 100 | Lift in top 1% |
